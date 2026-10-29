@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install maturin from PyPI
-        uses: install-pinned/maturin@283efe12131e690c3a0d6668f827c1e467a1b610  # 1.15.0
+        uses: install-pinned/maturin@a23d90b38bbf810541c8438d040ae8ca2cc04403  # 1.16.0
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
